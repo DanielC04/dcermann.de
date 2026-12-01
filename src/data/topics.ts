@@ -36,6 +36,7 @@ export const topics: Topic[] = [
   { id: 'networks',         label: 'Graphs & Networks' },
   { id: 'software',         label: 'Software & Data Systems' },
   { id: 'chemistry',        label: 'Chemistry' },
+  { id: 'agriculture',      label: 'Agriculture & Climate' },
   { id: 'finance',          label: 'Finance' },
   { id: 'fiction',          label: 'Fiction' },
 ];
@@ -88,6 +89,10 @@ export const tagToTopic: Record<string, string | null> = {
   'nanomaterials':          'chemistry',
   'quantum-dots':           'chemistry',
   'nanoparticle-synthesis': 'chemistry',
+
+  // Agriculture & climate
+  'agriculture':        'agriculture', // crop systems, farm economics, land use
+  'climate-adaptation': 'agriculture', // adapting to climate change, climate risk
 
   // Finance
   'finance':             'finance',
