@@ -39,7 +39,7 @@
   title: "Co-Founder, HPI AI Safety Initiative (HAIS)",
   location: "Potsdam, Germany",
   date: "07/2026 - now",
-  description: "Student initiative at Hasso Plattner Institute · Part of the Pathfinder program since 08/2026",
+  description: "Student initiative at Hasso Plattner Institute",
   title-link: "https://hpi-ai-safety.de",
 )
 
@@ -47,6 +47,13 @@
 - Co-founded a student group helping HPI students into AI safety careers
 - Run a weekly reading circle, 3-4 large events per semester and joint conference visits
 ]
+
+#resume-entry(
+  title: "Pathfinder Fellow",
+  location: "Potsdam, Germany",
+  date: "08/2026 - now",
+  description: "Kairos Pathfinder Fellowship · Winter semester 2026/27 and summer semester 2027",
+)
 
 #resume-entry(
   title: "Technical AI Safety course",

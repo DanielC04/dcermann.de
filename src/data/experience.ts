@@ -16,8 +16,15 @@ export const experiences: ExperienceItem[] = [
   {
     title: 'Co-Founder @ HPI AI Safety Initiative',
     description:
-      'Co-founded HAIS, a student group at HPI helping students into AI safety careers: a weekly reading circle, 3–4 large events per semester and joint conference visits. Part of the Pathfinder program since August 2026.',
+      'Co-founded HAIS, a student group at HPI helping students into AI safety careers: a weekly reading circle, 3–4 large events per semester and joint conference visits.',
     years: 'Jul 2026 – present',
+    logo: '/images/logos/hais_logo.png',
+  },
+  {
+    title: 'Pathfinder Fellow',
+    description:
+      'Pathfinder Fellowship for the winter semester 2026/27 and the summer semester 2027, supporting my work building the HPI AI Safety Initiative.',
+    years: 'Aug 2026 – present',
     logo: '/images/logos/hais_logo.png',
   },
   {
